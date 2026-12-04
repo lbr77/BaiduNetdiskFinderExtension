@@ -1,0 +1,5 @@
+framework module BaiduPan {
+    umbrella header "BaiduPan.h"
+    export *
+    module * { export * }
+}

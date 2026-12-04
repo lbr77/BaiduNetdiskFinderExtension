@@ -1,0 +1,35 @@
+# Pinned SHA-256 of the upstream BaiduNetdisk engine binaries this wrapper
+# was reverse-engineered and tested against.
+#
+#   engine:  libbrowserengine 1.3.7.35   (browser_engine_get_version)
+#   client:  BaiduNetdisk for Mac 8.10.x, arm64   (UA "netdisk;8.10.5")
+#
+# Layout: two sections matching where each file must end up after
+# scripts/fetch-runtime.sh. Verify with:
+#
+#   scripts/fetch-runtime.sh /Applications/BaiduNetdisk.app   # auto-verifies
+#   # or manually:
+#   (cd BaiduPanSDK/Resources && shasum -a 256 -c runtime.sha256 --ignore-missing)
+#
+# A different official-client version MAY still work (the browser_engine_*
+# ABI has been stable), but treat hash mismatches as untested.
+
+# ---- files that belong in BaiduPanSDK/Resources/Runtime/ ----
+237e192d1d968721d2c336858060b4e0bf28b67a5a5c6358e729bd493e2b9120  Runtime/libbrowserengine.dylib
+a8adc5735250aad81fc51bb92aecdc46f1817179cf96eb3fa7bfa5a329b453d3  Runtime/libbnusdk.dylib
+2f8f94651d5868e33a6123a1140a884fc814ace6e197880c24049040915e6c21  Runtime/libbtsdk.dylib
+2148661b4eb6dca1b51830e8a90c07644b216b6d4a47a8e27d90d59333a32dfc  Runtime/libdls.dylib
+7255c8d2c5b85ea451b98f388bc88cf9207462b9af89177096317fc573f853cf  Runtime/libentsyncengine.dylib
+bc86a627e08ae4d5d9154faea11e22e85d7c939b5201acd25c14613c56c91c8a  Runtime/libkernel.dylib
+b749e5c172fcfffbe1b4b496da5824ae8778ab7e5d3b759122c4be053d9a5ad9  Runtime/libminosagent.dylib
+e1f5f127676db0a3c61bfa4a0227191a280a8781fccacf36be6c8b7e8e85a42d  Runtime/libnetbase.dylib
+5fe7b18592c7578e268fccf75009e7f60da388717e167af390da551d419f5976  Runtime/libsecsdk.dylib
+cb4ed3c89e3001defccbbb243c552b24432d603c7d71255a398cab958196d5c0  Runtime/libsyncengine.dylib
+cf797e495622c962cb1f50872e295fe9c170172593a27194c5386a0cf9bf5a7d  Runtime/netdisk_service
+3ab83efa5f53027b60ea6f442f7925180b3ea9b83f2ddd3fd1c1f79b63e7a53f  Runtime/baidunetdiskhost
+8250bb185198916ecccae77fa3153ff5f2f9f3a8473384daa1725c38e3f3e0d5  Runtime/cacert.pem
+
+# ---- files that belong in BaiduPanSDK/Resources/BundleResources/ ----
+8250bb185198916ecccae77fa3153ff5f2f9f3a8473384daa1725c38e3f3e0d5  BundleResources/cacert.pem
+fe0b0465939cec40cc2ca085e6fbfe2ce2bc88c2781505d617f189044136280a  BundleResources/default.db
+56a41e0dedca1aa5b6883f92ea225cf3d6f90b05818ec05d38f30054fcd5bdd0  BundleResources/BaiduNetdiskModuleList.db

@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode / build output
+BaiduDrive/build/
+BaiduPanSDK/build/
+dist/
+
+# XcodeGen-generated project (regenerate with `xcodegen generate`)
+# Tracked intentionally? No — project.pbxproj is generated from project.yml.
+# (Uncomment the next line if you prefer not to track it; currently tracked
+#  so the project opens without xcodegen installed.)
+# BaiduDrive/BaiduDrive.xcodeproj/
+
+# ---------------------------------------------------------------------------
+# Upstream Baidu Netdisk proprietary binaries — NEVER commit these.
+# Obtained from the official macOS client; use scripts/fetch-runtime.sh.
+# ---------------------------------------------------------------------------
+BaiduPanSDK/Resources/Runtime/
+BaiduPanSDK/Resources/BundleResources/cacert.pem
+BaiduPanSDK/Resources/BundleResources/default.db
+BaiduPanSDK/Resources/BundleResources/BaiduNetdiskModuleList.db
+*.i64
+*.idb
+
+# leftover extraction staging dirs
+/250528/

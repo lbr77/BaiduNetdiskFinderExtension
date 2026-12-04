@@ -1,0 +1,1811 @@
+{
+ "library": "libbrowserengine.dylib",
+ "version": "1.3.7.35",
+ "functions": {
+  "browser_engine_sharelink_batch_query_info": {
+   "return": "uint32",
+   "args": "\"string\",o().inout(\"int64*\"),o().pointer(r)"
+  },
+  "browser_engine_get_version": {
+   "return": "string",
+   "args": ""
+  },
+  "browser_engine_global_init": {
+   "return": "uint32",
+   "args": "s().pointer(l),s().pointer(p),\"string\""
+  },
+  "browser_engine_global_uninit": {
+   "return": "uint32",
+   "args": "s().pointer(Q)"
+  },
+  "browser_engine_electron_begin_uninit": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_evoked_open_smart_pic": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_set_login_state": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_clear_login_state": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_set_config": {
+   "return": "uint32",
+   "args": "\"uint32\",\"string\""
+  },
+  "browser_engine_refresh_cache": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\""
+  },
+  "browser_engine_refresh_video_ticks": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_fetch_file_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"int32\",\"int32\",\"uint32\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_fetch_file_list_without_touch_cur_path": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"int32\",\"int32\",\"uint32\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_backup_fetch_display_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"int32\",\"int32\",\"uint32\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_fetch_folder_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"int32\",\"int32\",\"uint32\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_fetch_file_list_by_category": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",\"int32\",\"int32\",\"uint32\",\"bool\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_ocr_search_file_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"int32\",\"int32\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_imchat_search_file_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",s().inout(\"int64*\"),s().pointer(d)"
+  },
+  "browser_engine_get_knowledge_sublist": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\",s().inout(\"int64*\"),s().pointer(h)"
+  },
+  "browser_engine_cancel_shared_dir": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(g)"
+  },
+  "browser_engine_leave_shared_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"bool\",s().inout(\"int64*\"),s().pointer(m)"
+  },
+  "browser_engine_download_shared_folder": {
+   "return": "uint32",
+   "args": "\"int64\",\"int64\",\"string\",s().inout(\"int64*\"),s().pointer(f)"
+  },
+  "browser_engine_web_download_register_callback": {
+   "return": "uint32",
+   "args": "s().pointer(w)"
+  },
+  "browser_engine_web_download_register_browser": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_web_download_fetch_squence": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"bool\""
+  },
+  "browser_engine_upload_files": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\""
+  },
+  "browser_engine_upload_type_files": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",\"int32\""
+  },
+  "browser_engine_upload_files_priority": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\""
+  },
+  "browser_engine_upload_general_files": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_set_cowork_upload_config": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_get_task_items": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"uint32\",\"int32\",\"int32\",s().pointer(v),s().inout(\"int64*\")"
+  },
+  "browser_engine_get_task_type_items": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"uint32\",\"int32\",\"int32\",s().pointer(v),s().inout(\"int64*\"),\"int32\""
+  },
+  "browser_engine_enqueue_task": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"string\""
+  },
+  "browser_engine_enqueue_type_task": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"int32\",\"string\""
+  },
+  "browser_engine_enqueue_all_task": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\""
+  },
+  "browser_engine_pause_task": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"string\""
+  },
+  "browser_engine_pause_all_task": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\""
+  },
+  "browser_engine_delete_task": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"string\",\"bool\""
+  },
+  "browser_engine_delete_all_task": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"bool\""
+  },
+  "browser_engine_set_task_callback": {
+   "return": "uint32",
+   "args": "\"bool\",s().pointer(O),s().pointer(A),s().pointer(C),s().pointer(I),s().pointer(R)"
+  },
+  "browser_engine_get_history_items": {
+   "return": "uint32",
+   "args": "\"string\",\"int32\",\"string\",\"int64\",\"int32\",s().pointer(T),s().inout(\"int64*\")"
+  },
+  "browser_engine_get_task_count": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"uint32\",s().inout(\"int32*\"),s().inout(\"int32*\"),s().inout(\"int32*\"),s().inout(\"int32*\")"
+  },
+  "browser_engine_get_task_size": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"uint32\",s().inout(\"int64*\"),s().inout(\"int64*\"),s().inout(\"int64*\"),s().inout(\"int64*\")"
+  },
+  "browser_engine_download_self_files": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_download_share_files": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_download_mbox_files": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_download_bt_files": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_download_cowork_files": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_consume_membership_speedup": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),s().pointer(N)"
+  },
+  "browser_engine_consume_ticket_speedup": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),\"int32\",\"string\",s().pointer(x)"
+  },
+  "browser_engine_query_ticket_speedup": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),\"int32\",s().pointer(k)"
+  },
+  "browser_engine_set_proxy": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\",\"int32\",\"string\",\"string\""
+  },
+  "browser_engine_set_param_by_id": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\""
+  },
+  "browser_engine_set_setting": {
+   "return": "uint32",
+   "args": "\"bool\",\"string\",\"string\",\"string\""
+  },
+  "browser_engine_minos_logid": {
+   "return": "uint64",
+   "args": ""
+  },
+  "browser_engine_minos_log": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\",\"string\",\"string\""
+  },
+  "browser_engine_media_create_video_player": {
+   "return": "uint32",
+   "args": "s().inout(\"int32*\")"
+  },
+  "browser_engine_media_create_audio_player": {
+   "return": "uint32",
+   "args": "s().inout(\"int32*\")"
+  },
+  "browser_engine_media_destroy_player": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_media_set_param": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\""
+  },
+  "browser_engine_media_control": {
+   "return": "uint32",
+   "args": "\"int32\",\"uint32\""
+  },
+  "browser_engine_media_seek": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\",\"bool\""
+  },
+  "browser_engine_media_seek_to": {
+   "return": "uint32",
+   "args": "\"int32\",\"int64\",\"bool\""
+  },
+  "browser_engine_media_adjust_vol": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\""
+  },
+  "browser_engine_media_set_speed": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\",\"int32\",\"int32\""
+  },
+  "browser_engine_media_get_duration": {
+   "return": "uint32",
+   "args": "\"int32\",s().inout(\"int32*\")"
+  },
+  "browser_engine_media_get_pos": {
+   "return": "uint32",
+   "args": "\"int32\",s().inout(\"int32*\")"
+  },
+  "browser_engine_media_change_subtitle": {
+   "return": "uint32",
+   "args": "\"int32\",\"uint32\",\"string\""
+  },
+  "browser_engine_media_refresh_paninside_subtitle": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_media_set_subtitle_offset": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\""
+  },
+  "browser_engine_media_get_subtitle_offset": {
+   "return": "uint32",
+   "args": "\"int32\",s().inout(\"int32*\")"
+  },
+  "browser_engine_media_set_msg_callback": {
+   "return": "uint32",
+   "args": "\"int32\",s().pointer(M)"
+  },
+  "browser_engine_media_set_update_callback": {
+   "return": "uint32",
+   "args": "\"int32\",s().pointer(D)"
+  },
+  "browser_engine_media_set_buf_callback": {
+   "return": "uint32",
+   "args": "\"int32\",s().pointer(L)"
+  },
+  "browser_engine_media_set_view_frame": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\",\"int32\",\"int32\",\"int32\",\"int32\",\"int32\""
+  },
+  "browser_engine_media_switch_view": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_media_change_resolution": {
+   "return": "uint32",
+   "args": "\"int32\",\"uint32\""
+  },
+  "browser_engine_media_set_video_decode_mode": {
+   "return": "uint32",
+   "args": "\"int32\",\"uint32\""
+  },
+  "browser_engine_media_set_audio_render_mode": {
+   "return": "uint32",
+   "args": "\"int32\",\"uint32\""
+  },
+  "browser_engine_media_fix_audio_mute": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\",\"int32\""
+  },
+  "browser_engine_media_set_audio_device": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\""
+  },
+  "browser_engine_media_set_intelligent_hd": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\""
+  },
+  "browser_engine_media_set_sound_effect": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\""
+  },
+  "browser_engine_media_refresh_speed_info": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_media_destroy_all": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_media_destroy_all_audio_player": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_http_upload_memory": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",s().inout(\"int32*\"),s().pointer(B)"
+  },
+  "browser_engine_http_download_memory": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",s().inout(\"int32*\"),s().pointer(B)"
+  },
+  "browser_engine_http_download_file": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",s().inout(\"int32*\"),s().pointer(B)"
+  },
+  "browser_engine_switch_enterprise_space": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_action_message": {
+   "return": "uint32",
+   "args": "\"uint32\",\"string\""
+  },
+  "browser_engine_refresh_device_status": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_download_files_by_check": {
+   "return": "uint32",
+   "args": "\"string\",\"int32\",\"string\""
+  },
+  "browser_engine_get_file_record": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\",s().inout(\"int64*\"),s().pointer(U)"
+  },
+  "browser_engine_confirm_unusual_state": {
+   "return": "uint32",
+   "args": "\"bool\",\"bool\""
+  },
+  "browser_engine_set_desktop_alias": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_set_enterprise_info": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_set_download_speedup_package_info_change_callback": {
+   "return": "uint32",
+   "args": "s().pointer(W)"
+  },
+  "browser_engine_get_download_speedup_package_info": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),s().inout(\"int64*\"),s().inout(\"int64*\"),s().inout(\"int64*\")"
+  },
+  "browser_engine_refresh_download_speedup_package_info": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_set_use_download_speedup_package": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_search_file_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",\"uint32\",\"int32\",\"int32\",\"uint32\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_common_search_file_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",\"int32\",\"uint32\",\"bool\",\"int32\",\"int32\",s().inout(\"int64*\"),s().pointer(d)"
+  },
+  "browser_engine_universal_server_search_file_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",\"int32\",\"int32\",\"int32\",\"bool\",s().inout(\"int64*\"),s().pointer(u)"
+  },
+  "browser_engine_call_ipc_logout": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_call_ipc_logout_with_error_code": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_call_ipc_exit": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_lock_app": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_ocr_search_apply": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),s().pointer(F)"
+  },
+  "browser_engine_ocr_search_get_status": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),s().pointer($)"
+  },
+  "browser_engine_get_http_download_file_info": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",s().inout(\"int32*\"),s().pointer(q)"
+  },
+  "browser_engine_download_cloud_file": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\""
+  },
+  "browser_engine_backup_append_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",\"string\",\"uint32\",\"bool\",s().inout(\"int32*\")"
+  },
+  "browser_engine_backup_remove_dir": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_backup_change_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_backup_get_flow_status": {
+   "return": "uint32",
+   "args": "s().pointer(b)"
+  },
+  "browser_engine_backup_need_version": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_backup_refresh_wechat_info": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_backup_get_version_state": {
+   "return": "uint32",
+   "args": "s().inout(\"bool*\")"
+  },
+  "browser_engine_backup_set_setting": {
+   "return": "uint32",
+   "args": "\"uint32\",\"string\""
+  },
+  "browser_engine_backup_pause_backup": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_backup_start_backup": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_backup_instant_backup": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_set_backup_callback": {
+   "return": "uint32",
+   "args": "s().pointer(E),s().pointer(S),s().pointer(y)"
+  },
+  "browser_engine_refresh_backup_list_callback": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_backup_set_list_sort": {
+   "return": "uint32",
+   "args": "\"uint32\",\"bool\""
+  },
+  "browser_engine_hide_taskbar": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_create_game_desktop_short_cut": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\""
+  },
+  "browser_engine_media_get_preview_thumbnail": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),\"int32\",\"int32\",s().pointer(V)"
+  },
+  "browser_engine_media_get_preview_thumbnail_by_path": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),\"string\",s().pointer(V)"
+  },
+  "browser_engine_end_drag_download": {
+   "return": "uint32",
+   "args": "\"int64\""
+  },
+  "browser_engine_operate_local_file": {
+   "return": "uint32",
+   "args": "\"uint32\",\"string\""
+  },
+  "browser_engine_cloud_print_register_callback": {
+   "return": "uint32",
+   "args": "s().pointer(H),s().pointer(j)"
+  },
+  "browser_engine_cloud_print_unregister_callback": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_cloud_print_query_fsid": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_cloud_print_confirm_upload": {
+   "return": "uint32",
+   "args": "\"int32\",\"bool\",\"bool\""
+  },
+  "browser_engine_ocr": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",s().inout(\"int64*\"),s().pointer(K)"
+  },
+  "browser_engine_log_instant_report": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_refresh_removable_device": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_set_collect_clipboard": {
+   "return": "uint32",
+   "args": "\"uint32\",s().pointer(G)"
+  },
+  "browser_engine_remove_collect_clipboard": {
+   "return": "uint32",
+   "args": "\"uint32\""
+  },
+  "browser_engine_hide_cursor": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_media_save_image": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\""
+  },
+  "browser_engine_media_destroy_all_video_player": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_game_can_download": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_handle_game_download_complete": {
+   "return": "uint32",
+   "args": "\"string\",\"int64\",\"string\",\"string\""
+  },
+  "browser_engine_game_center_switch_page": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_game_center_close_page": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_game_center_close_all": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_game_center_update_hwnd_size": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_game_center_has_embed_game": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_register_refresh_list_callback": {
+   "return": "uint32",
+   "args": "s().pointer(Y)"
+  },
+  "browser_engine_unregister_refresh_list_callback": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_restart_local_file_view": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_shutdown_system": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_set_cloud_mirror_progress_callback": {
+   "return": "uint32",
+   "args": "s().pointer(z)"
+  },
+  "browser_engine_clear_all_cloud_mirror_task": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_local_move_to_sync": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_open_cloud_mirror_path": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_asr_start_recognition": {
+   "return": "uint32",
+   "args": "\"string\",s().pointer(X)"
+  },
+  "browser_engine_asr_stop_recognition": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_asr_start_playback": {
+   "return": "uint32",
+   "args": "\"string\",s().pointer(J)"
+  },
+  "browser_engine_asr_stop_playback": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_jump_to_web_win": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_get_auth_url": {
+   "return": "uint32",
+   "args": "\"string\",s().pointer(te)"
+  },
+  "browser_engine_top_task": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"string\""
+  },
+  "browser_engine_search_localpath_from_download_history": {
+   "return": "uint32",
+   "args": "\"string\",s().pointer(P)"
+  },
+  "browser_engine_refresh_scene_limit": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_netdisk_upgrade_notify": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_free": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_get_download_play": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int32*\"),s().pointer(ee)"
+  },
+  "browser_engine_set_download_play": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_update_filelist_db": {
+   "return": "uint32",
+   "args": "\"bool\",\"string\""
+  },
+  "browser_engine_server_path_query_fsid": {
+   "return": "uint32",
+   "args": "\"string\",s().pointer(ne)"
+  },
+  "browser_engine_file_usage_report": {
+   "return": "uint32",
+   "args": "\"int64\",\"int64\""
+  },
+  "browser_engine_media_check_d3d_render": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_media_set_loop_from_to": {
+   "return": "uint32",
+   "args": "\"int32\",\"int64\",\"int64\",\"bool\""
+  },
+  "browser_engine_media_step_frame": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\""
+  },
+  "browser_engine_media_seek_to_position": {
+   "return": "uint32",
+   "args": "\"int32\",\"int64\""
+  },
+  "browser_engine_media_begin_scrub": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_media_scrub_to_position": {
+   "return": "uint32",
+   "args": "\"int32\",\"int64\""
+  },
+  "browser_engine_media_end_scrub": {
+   "return": "uint32",
+   "args": "\"int32\",\"bool\",\"bool\""
+  },
+  "browser_engine_media_set_scrub_quality": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\""
+  },
+  "browser_engine_media_get_frame_rate": {
+   "return": "uint32",
+   "args": "\"int32\",s().inout(\"double*\")"
+  },
+  "browser_engine_media_get_total_frames": {
+   "return": "uint32",
+   "args": "\"int32\",s().inout(\"int64*\")"
+  },
+  "browser_engine_file_trash_register_callback": {
+   "return": "uint32",
+   "args": "s().pointer(ie),s().pointer(oe),s().pointer(re),s().pointer(se)"
+  },
+  "browser_engine_file_trash_unregister_callback": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_file_trash_common_scan": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_file_trash_common_cancel_scan": {
+   "return": "uint32",
+   "args": "\"int32\""
+  },
+  "browser_engine_fetch_file_trash_common_scan_result": {
+   "return": "uint32",
+   "args": "\"int32\",\"uint32\",\"uint32\",s().pointer(ae)"
+  },
+  "browser_engine_file_trash_common_clear": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\",\"string\",\"bool\""
+  },
+  "browser_engine_create_folder_desktop_shortcut": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\""
+  },
+  "browser_engine_refresh_by_type": {
+   "return": "uint32",
+   "args": "\"uint32\""
+  },
+  "browser_engine_ocpc_report": {
+   "return": "uint32",
+   "args": "\"string\",\"int32\""
+  },
+  "browser_engine_media_sync_player_state": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\""
+  },
+  "browser_engine_media_set_preload_info": {
+   "return": "uint32",
+   "args": "\"int32\",\"string\""
+  },
+  "browser_engine_preview_image": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_video_ipc_send_message": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_video_ipc_set_message_callback": {
+   "return": "void",
+   "args": "s().pointer(Z),\"void *\""
+  },
+  "browser_engine_video_ipc_get_status": {
+   "return": "int32",
+   "args": ""
+  },
+  "browser_engine_seston_apply_topmost": {
+   "return": "int",
+   "args": "\"int64\",\"int\""
+  },
+  "browser_engine_seston_order_front": {
+   "return": "int",
+   "args": "\"int64\""
+  },
+  "browser_engine_seston_register_drag_monitor": {
+   "return": "int",
+   "args": "\"int64\",\"void *\",\"void *\""
+  },
+  "browser_engine_seston_unregister_drag_monitor": {
+   "return": "int",
+   "args": ""
+  },
+  "browser_engine_ent_category_list": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"int32\",\"int32\",\"uint32\",\"uint32\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_ent_tag_list": {
+   "return": "uint32",
+   "args": "\"string\",\"int32\",\"int32\",\"int32\",\"uint32\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_ent_group_list": {
+   "return": "uint32",
+   "args": "\"string\",\"int32\",\"int32\",\"uint32\",\"bool\",s().inout(\"int64*\"),s().pointer(_)"
+  },
+  "browser_engine_ent_set_sync_callback": {
+   "return": "uint32",
+   "args": "s().pointer(ce),s().pointer(pe),s().pointer(fn),s().pointer(we),s().pointer(be),s().pointer(de),s().pointer(ue),s().pointer(wn)"
+  },
+  "browser_engine_ent_get_sync_state": {
+   "return": "uint32",
+   "args": "s().inout(\"uint32*\"),s().inout(\"int32*\")"
+  },
+  "browser_engine_ent_get_file_record": {
+   "return": "uint32",
+   "args": "\"int32\",\"int32\",s().inout(\"int64*\"),s().pointer(U)"
+  },
+  "browser_engine_ent_enable_sync": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_ent_refresh_flow": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_ent_reset_sync": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_ent_start_sync": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_ent_pause_sync": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_ent_stop_sync": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_ent_set_sync_root_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",s().pointer(bn),\"bool\""
+  },
+  "browser_engine_ent_get_sync_task_item": {
+   "return": "uint32",
+   "args": "\"uint32\",s().pointer(Ee),s().inout(\"int64*\")"
+  },
+  "browser_engine_ent_get_file_sync_status": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",s().pointer(fe),s().inout(\"int64*\")"
+  },
+  "browser_engine_ent_get_files_sync_status": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",s().pointer(he),s().inout(\"int64*\")"
+  },
+  "browser_engine_ent_set_desktop_alias": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_ent_add_sync_dir": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(En)"
+  },
+  "browser_engine_ent_delete_sync_dir": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(En)"
+  },
+  "browser_engine_open_aipic_with_param": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),\"string\",s().pointer(vn)"
+  },
+  "browser_engine_ent_backup_append_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",s().inout(\"int32*\")"
+  },
+  "browser_engine_ent_backup_verify_dir": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int32*\")"
+  },
+  "browser_engine_ent_backup_remove_dir": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_ent_backup_change_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_ent_start_backup": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_ent_stop_backup": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_ent_set_backup_callback": {
+   "return": "uint32",
+   "args": "s().pointer(Sn),s().pointer(yn)"
+  },
+  "browser_engine_ent_post_backup_status": {
+   "return": "uint32",
+   "args": "s().pointer(Sn)"
+  },
+  "browser_engine_get_extension_status": {
+   "return": "uint32",
+   "args": "\"uint32\",s().inout(\"uint32*\")"
+  },
+  "browser_engine_install_browser_extension": {
+   "return": "uint32",
+   "args": "\"uint32\""
+  },
+  "browser_engine_open_browser": {
+   "return": "uint32",
+   "args": "\"uint32\""
+  },
+  "browser_engine_trash_scan_duplicate": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",s().inout(\"int64*\"),s().pointer(We),s().pointer(Fe)"
+  },
+  "browser_engine_trash_scan_trash": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer($e),s().pointer(Ve)"
+  },
+  "browser_engine_trash_scan_empty_dir": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(He),s().pointer(je)"
+  },
+  "browser_engine_trash_cancel_scan": {
+   "return": "uint32",
+   "args": "\"int64\""
+  },
+  "browser_engine_trash_fetch_duplicate": {
+   "return": "uint32",
+   "args": "\"string\",\"int32\",\"int32\",s().inout(\"int64*\"),s().pointer(Ke)"
+  },
+  "browser_engine_trash_fetch_trash": {
+   "return": "uint32",
+   "args": "\"uint32\",\"uint32\",s().inout(\"int64*\"),s().pointer(Ge)"
+  },
+  "browser_engine_trash_fetch_empty_dir": {
+   "return": "uint32",
+   "args": "\"uint32\",\"uint32\",s().inout(\"int64*\"),s().pointer(Ye)"
+  },
+  "browser_engine_trash_clear_duplicate": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(ze),s().pointer(qe)"
+  },
+  "browser_engine_trash_clear_trash": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(Xe),s().pointer(Je)"
+  },
+  "browser_engine_trash_clear_empty_dir": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(Qe),s().pointer(Ze)"
+  },
+  "browser_engine_trash_submit_appeal_file": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(en)"
+  },
+  "browser_engine_online_edit_register_callback": {
+   "return": "uint32",
+   "args": "s().pointer(ke),s().pointer(De),s().pointer(Le),s().pointer(Me),s().pointer(Be),s().pointer(Ue),s().inout(\"int64*\")"
+  },
+  "browser_engine_online_edit_unregister_callback": {
+   "return": "uint32",
+   "args": "\"int64\""
+  },
+  "browser_engine_online_edit_cache_doc_file": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_online_edit_save_doc_file": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_online_edit_del_cache_task": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_online_edit_del_save_task": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_online_edit_del_all_save_task": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_open_file_with_tool": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_consume_pay_after_use_ticket_speedup": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),\"int32\",\"string\",s().pointer(An)"
+  },
+  "browser_engine_recent_report": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(ve)"
+  },
+  "browser_engine_recent_list": {
+   "return": "uint32",
+   "args": "\"bool\",\"bool\",s().inout(\"int64*\"),s().pointer(Ae)"
+  },
+  "browser_engine_recent_video_list": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),s().pointer(Oe)"
+  },
+  "browser_engine_recent_delete": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(Ce)"
+  },
+  "browser_engine_recent_clear": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),s().pointer(Ie)"
+  },
+  "browser_engine_recent_file_delete": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(Re)"
+  },
+  "browser_engine_recent_video_delete": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(Te)"
+  },
+  "browser_engine_enqueue_remote_task": {
+   "return": "uint32",
+   "args": "s().pointer(sn),\"string\",s().inout(\"int64*\")"
+  },
+  "browser_engine_pause_remote_task": {
+   "return": "uint32",
+   "args": "s().pointer(an),\"string\",s().inout(\"int64*\")"
+  },
+  "browser_engine_delete_remote_task": {
+   "return": "uint32",
+   "args": "s().pointer(cn),\"string\",\"bool\",s().inout(\"int64*\")"
+  },
+  "browser_engine_enqueue_all_remote_task": {
+   "return": "uint32",
+   "args": "s().pointer(ln),s().inout(\"int64*\")"
+  },
+  "browser_engine_pause_all_remote_task": {
+   "return": "uint32",
+   "args": "s().pointer(pn),s().inout(\"int64*\")"
+  },
+  "browser_engine_delete_all_remote_task": {
+   "return": "uint32",
+   "args": "s().pointer(dn),\"bool\",s().inout(\"int64*\")"
+  },
+  "browser_engine_get_remote_task_items": {
+   "return": "uint32",
+   "args": "\"string\",\"int32\",s().pointer(_n),\"uint32\",s().inout(\"int64*\")"
+  },
+  "browser_engine_enable_auto_get_task_items": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_set_remote_task_callback": {
+   "return": "uint32",
+   "args": "s().pointer(hn),s().pointer(gn),s().pointer(mn),s().pointer(un)"
+  },
+  "browser_engine_safebox_get_state": {
+   "return": "uint32",
+   "args": "s().inout(\"bool*\"),s().inout(\"bool*\"),s().inout(\"bool*\")"
+  },
+  "browser_engine_safebox_active": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(Pe)"
+  },
+  "browser_engine_safebox_lock": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),s().pointer(Ne)"
+  },
+  "browser_engine_safebox_unlock": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",\"string\",\"bool\",s().inout(\"int64*\"),s().pointer(xe)"
+  },
+  "browser_engine_sdcard_register_callback": {
+   "return": "uint32",
+   "args": "s().pointer(nn),s().pointer(tn),s().pointer(on),s().pointer(rn)"
+  },
+  "browser_engine_sdcard_unregister_callback": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_sdcard_start_backup_data_generate": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_sdcard_start_onekey_backup_data_generate": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_sdcard_query_device_info": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_sdcard_check_cache_disk_space": {
+   "return": "uint32",
+   "args": "s().inout(\"bool*\")"
+  },
+  "browser_engine_sdcard_clear_all_cache": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_set_sync_callback": {
+   "return": "uint32",
+   "args": "s().pointer(ce),s().pointer(le),s().pointer(pe),s().pointer(me),s().pointer(we),s().pointer(be),s().pointer(de),s().pointer(ue)"
+  },
+  "browser_engine_get_sync_state": {
+   "return": "uint32",
+   "args": "s().inout(\"uint32*\"),s().inout(\"int32*\")"
+  },
+  "browser_engine_enable_sync": {
+   "return": "uint32",
+   "args": "\"bool\""
+  },
+  "browser_engine_refresh_flow": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_reset_sync": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_start_sync": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_pause_sync": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_stop_sync": {
+   "return": "uint32",
+   "args": ""
+  },
+  "browser_engine_set_sync_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",s().pointer(_e)"
+  },
+  "browser_engine_get_sync_task_item": {
+   "return": "uint32",
+   "args": "\"uint32\",s().pointer(Ee),s().inout(\"int64*\")"
+  },
+  "browser_engine_get_file_sync_status": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",s().pointer(fe),s().inout(\"int64*\")"
+  },
+  "browser_engine_get_files_sync_status": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",s().pointer(he),s().inout(\"int64*\")"
+  },
+  "browser_engine_get_sync_dir_list": {
+   "return": "uint32",
+   "args": "\"string\",s().pointer(ge),s().inout(\"int64*\")"
+  },
+  "browser_engine_set_sync_dir_blacklist": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_add_sync_dir_blacklist": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_delete_sync_dir_blacklist": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_is_invalid_system_sync_path": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"bool*\")"
+  },
+  "browser_engine_satisfy_cloud_mirror_sys": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"bool*\")"
+  },
+  "browser_engine_set_new_sync_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",s().pointer(Se)"
+  },
+  "browser_engine_change_sync_dir": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",s().pointer(ye)"
+  },
+  "browser_engine_sharelink_verify_pwd": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",\"string\",\"string\",\"bool\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_sharelink_fetch_captcha": {
+   "return": "uint32",
+   "args": "s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_sharelink_query_file_list": {
+   "return": "uint32",
+   "args": "\"string\",\"int64\",\"int64\",\"string\",\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_sharelink_transfer": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_sharelink_report_bad": {
+   "return": "uint32",
+   "args": "\"uint32\",\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_sharelink_query_link_info": {
+   "return": "uint32",
+   "args": "\"string\",\"bool\",\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_sharelink_subscribe": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_get_share_download_info": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_is_valid_share_link": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"bool*\")"
+  },
+  "browser_engine_sharelink_query_subscribe_knowledge": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_sharelink_subscribe_knowledge": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_get_knowledge_subnotice": {
+   "return": "uint32",
+   "args": "\"string\",s().inout(\"int64*\"),s().pointer(On)"
+  },
+  "browser_engine_detect_sharelink": {
+   "return": "uint32",
+   "args": "\"string\""
+  },
+  "browser_engine_audio_trans_register_callback": {
+   "return": "uint32",
+   "args": "s().pointer(Cn),s().pointer(In),s().inout(\"int64*\")"
+  },
+  "browser_engine_audio_trans_unregister_callback": {
+   "return": "uint32",
+   "args": "\"int64\""
+  },
+  "browser_engine_audio_trans_upload": {
+   "return": "uint32",
+   "args": "\"string\",\"string\""
+  },
+  "browser_engine_sharedir_dirsize": {
+   "return": "uint32",
+   "args": "\"string\",s().pointer(\"str\"),\"int\",s().inout(\"int64*\"),s().pointer(Tn)"
+  },
+  "browser_engine_sharedir_dirsizetask": {
+   "return": "uint32",
+   "args": "\"string\",\"string\",s().inout(\"int64*\"),s().pointer(Tn)"
+  }
+ },
+ "callbackPrototypes": {
+  "browserEngineBatchSharelinkCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineInternalLogCallback": {
+   "return": "void",
+   "args": "\"uint32\",\"string\""
+  },
+  "browserEngineCommonEventCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\",\"int32\""
+  },
+  "browserEngineFetchMultipleFileListCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"string\",\"int32\",\"string\",\"string\",\"int32\",\"bool\",\"int32\",\"bool\""
+  },
+  "browserEngineUniversalServerSearchFileListCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"string\",\"int32\",\"string\",\"string\",\"int32\",\"bool\",\"int32\",\"bool\""
+  },
+  "browserEngineFetchFileListCallback": {
+   "return": "void",
+   "args": "\"string\",\"int32\",\"int32\",\"string\",\"int32\",\"int32\",\"int32\",\"bool\""
+  },
+  "browserEngineGetKnowledgeSublistCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\",\"int32\""
+  },
+  "browserEngineCancelSharedDirCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineLeaveSharedDirCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "browserEngineDownloadSharedFolderCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "browserEngineWebDownloadCallback": {
+   "return": "void",
+   "args": "\"bool\",\"string\",\"int32\""
+  },
+  "browserEngineGetBackupFlowCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int64\""
+  },
+  "browserEngineGetBackupStateCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\""
+  },
+  "browserEngineGetServerBackupListCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineNotifyBackupStateCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineGetTaskItemsCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"string\",\"int32\""
+  },
+  "browserEngineTaskProgressCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineTaskStartCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineTaskEndCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineCmdChangeCallback": {
+   "return": "void",
+   "args": "\"int32\""
+  },
+  "browserEngineCmdErrorCallback": {
+   "return": "void",
+   "args": "\"string\",\"bool\",\"int32\""
+  },
+  "browserEngineGetHistoryCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"string\",\"int32\""
+  },
+  "browserEngineGetLocalPathFromDownloadHistoryCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\""
+  },
+  "browserEngineMembershipSpeedUpCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "browserEngineTicketSpeedUpCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"int32\""
+  },
+  "browserEngineQueryTicketSpeedUpCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"bool\""
+  },
+  "browserEnginePlayerUpdateCallback": {
+   "return": "void",
+   "args": "\"int32\",\"uint32\",\"int32\",\"int32\""
+  },
+  "browserEnginePlayerMessageCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"int32\",\"int32\",\"string\""
+  },
+  "browserEngineHttpRequestCompleteCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"int32\",\"string\",\"string\""
+  },
+  "browserEngineGetFileRecordCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"string\""
+  },
+  "browserEngineSetDownloadTrafficPackageCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int64\",\"int64\",\"int64\""
+  },
+  "browserEngineOcrSearchApplyCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineOcrSearchStatusCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "playerPreviewThumbnailCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineCloudPrintPromptCallback": {
+   "return": "void",
+   "args": "\"uint32\",\"string\""
+  },
+  "browserEngineCloudPrintQueryFsidCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineOcrCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineAiCollectClipboardCallback": {
+   "return": "void",
+   "args": ""
+  },
+  "browserEngineRefreshListCallback": {
+   "return": "void",
+   "args": ""
+  },
+  "browserEngineSetCloudMirrorProgressCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\""
+  },
+  "browserEngineGetHttpFileInfoCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"int64\",\"string\",\"string\""
+  },
+  "browserEngineAsrRecognitionCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\""
+  },
+  "browserEngineAsrPlaybackCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\""
+  },
+  "browserEngineExitFinishedCallback": {
+   "return": "void",
+   "args": "\"bool\""
+  },
+  "browserEngineVideoIpcMessageCallback": {
+   "return": "void",
+   "args": "\"string\",\"int32\",\"void *\""
+  },
+  "browserEngineGetDownloadPlayCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"string\""
+  },
+  "browserEngineGetFsidByPathCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\""
+  },
+  "browserEngineGetAuthUrlCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineFileTrashScanProgressCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\""
+  },
+  "browserEngineFileTrashCleanProgressCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\""
+  },
+  "browserEngineFileTrashScanEndCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"string\""
+  },
+  "browserEngineFileTrashCleanEndCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"string\""
+  },
+  "browserEngineFileTrashFetchResultCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"string\""
+  },
+  "browserEngineSyncStateChangeCallback": {
+   "return": "void",
+   "args": "\"uint32\",\"int32\",\"string\""
+  },
+  "browserEngineFlowInfoChangedCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int64\""
+  },
+  "browserEngineWorkSpaceUsedChangedCallback": {
+   "return": "void",
+   "args": "\"bool\""
+  },
+  "browserEngineSyncTaskEndCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineSyncDirDisappearCallback": {
+   "return": "void",
+   "args": "\"string\",\"int64\",\"string\",\"bool\""
+  },
+  "browserEngineSetSyncDirCallback": {
+   "return": "void",
+   "args": "\"int32\""
+  },
+  "browserEngineGetFilesSyncStatusCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"string\""
+  },
+  "browserEngineGetSyncDirListCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"string\""
+  },
+  "browserEngineSyncCountChangeCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\""
+  },
+  "browserEngineGetFileSyncStatusCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"uint32\",\"string\""
+  },
+  "browserEngineSyncTaskStartCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineSyncTaskProgressCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineGetSyncTaskCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"uint32\",\"string\""
+  },
+  "browserEngineSetNewSyncDirCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\""
+  },
+  "browserEngineChangeSyncDirCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\""
+  },
+  "browserEngineRecentReportCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "browserEngineRecentListCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"int32\",\"string\",\"string\""
+  },
+  "browserEngineRecentVideoListCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\",\"string\""
+  },
+  "browserEngineRecentDeleteCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineRecentClearCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineRecentFileDeleteCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "browserEngineRecentVideoDeleteCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineSafeboxActiveCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineSafeboxLockCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineSafeboxUnlockCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"int32\",\"string\""
+  },
+  "browserEngineOnlineEditCacheStartCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineOnlineEditCacheEndCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineOnlineEditCacheChangedCallback": {
+   "return": "void",
+   "args": "\"string\",\"string\""
+  },
+  "browserEngineOnlineEditSaveStartCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineOnlineEditSaveEndCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineOnlineEditSaveErrorCallback": {
+   "return": "void",
+   "args": "\"int32\",\"string\",\"string\""
+  },
+  "BrowserEngineTrashDuplicateProgressCallback": {
+   "return": "void",
+   "args": "\"int64\",\"string\""
+  },
+  "BrowserEngineTrashDuplicateEndCallback": {
+   "return": "void",
+   "args": "\"int64\",\"string\""
+  },
+  "BrowserEngineTrashVideoProgressCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "BrowserEngineTrashVideoEndCallback": {
+   "return": "void",
+   "args": "\"int64\",\"string\""
+  },
+  "BrowserEngineTrashEmptyProgressCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "BrowserEngineTrashEmptyEndCallback": {
+   "return": "void",
+   "args": "\"int64\",\"string\""
+  },
+  "BrowserEngineTrashFetchDuplicatesCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\",\"int32\""
+  },
+  "BrowserEngineTrashFetchVideoCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "BrowserEngineTrashFetchEmptyCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "BrowserEngineScanTrashClearCallback": {
+   "return": "void",
+   "args": "\"int64\",\"uint32\",\"int32\""
+  },
+  "BrowserEngineScanTrashClearEndCallback": {
+   "return": "void",
+   "args": "\"int64\",\"uint32\",\"int32\",\"string\""
+  },
+  "BrowserEngineVideoTrashClearCallback": {
+   "return": "void",
+   "args": "\"int64\",\"uint32\",\"int32\""
+  },
+  "BrowserEngineVideoTrashClearEndCallback": {
+   "return": "void",
+   "args": "\"int64\",\"uint32\",\"int32\",\"string\""
+  },
+  "BrowserEngineEmptyTrashClearCallback": {
+   "return": "void",
+   "args": "\"int64\",\"uint32\",\"int32\""
+  },
+  "BrowserEngineEmptyTrashClearEndCallback": {
+   "return": "void",
+   "args": "\"int64\",\"uint32\",\"int32\",\"string\""
+  },
+  "BrowserEngineAppealTrashClearCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browser_engine_sdcard_backupdata_generated_callback": {
+   "return": "void",
+   "args": "\"int32\",\"string\",\"string\""
+  },
+  "browser_engine_sdcard_query_dev_info_callback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browser_engine_sdcard_check_callback": {
+   "return": "void",
+   "args": ""
+  },
+  "browser_engine_sdcard_removed_callback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "BrowserEngineResumeRemoteTaskCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "BrowserEnginePauseRemoteTaskCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "BrowserEngineDeleteRemoteTaskCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "BrowserEngineResumeRemoteAllTaskCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "BrowserEnginePauseRemoteAllTaskCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "BrowserEngineDeleteRemoteAllTaskCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\""
+  },
+  "BrowserEngineRefreshRemoteTaskCallback": {
+   "return": "void",
+   "args": "\"string\",\"int32\""
+  },
+  "BrowserEngineGetRemoteTaskCallBack": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"string\",\"int32\""
+  },
+  "BrowserEngineRemoteTaskStartCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "BrowserEngineRemoteTaskProgressCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "BrowserEngineRemoteTaskEndCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineEntSyncCountChangeCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int32\",\"int32\",\"int32\""
+  },
+  "browserEngineSyncDirStatusCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineSetEntSyncDirCallback": {
+   "return": "void",
+   "args": "\"string\",\"int32\""
+  },
+  "browserEngineEntSetSyncdirCallback": {
+   "return": "void",
+   "args": "\"int32\",\"int64\",\"string\""
+  },
+  "browserEngineBackupDirStateCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineSetBackupCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineBackupDirRemoveCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browser_engine_open_aipic_callback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "PayAfterUseCallback": {
+   "return": "void",
+   "args": "\"string\",\"int32\",\"int64\""
+  },
+  "browserEngineSharelinkCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "browserEngineAudioTransFileNotifyCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineAudioTransSaveEndCallback": {
+   "return": "void",
+   "args": "\"string\""
+  },
+  "browserEngineSharedirDirsizeCallback": {
+   "return": "void",
+   "args": "\"int64\",\"int32\",\"string\""
+  },
+  "sestonDragCallback": {
+   "return": "void",
+   "args": ""
+  }
+ },
+ "notes": [
+  "Signatures verbatim from official koffi FFI bindings in core.asar/main.js.",
+  "Argument ORDER matters and is sometimes unintuitive: fetch_file_list/search_file_list take cid BEFORE dirPath.",
+  "download_self_files(cid, jsonArray). upload_files(cid, typeJson, jsonArray)? — verify before use.",
+  "cookie out-params are int64; callback cookieIndex is int32 truncation of same value.",
+  "String outputs are engine-owned; official client never frees them except via koffi disposable FreeStr on some getters."
+ ]
+}
